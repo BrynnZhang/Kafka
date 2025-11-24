@@ -39,3 +39,8 @@ while True:
         st.dataframe(df.head(20))
 
     time.sleep(2)
+
+
+st.subheader("🚨 Anomalies Detected")
+anomalies = df[df["anomaly"] == True]
+st.dataframe(anomalies.tail(10))
